@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<title>שנה על התפר</title>
+<meta name="claude:search" content="An animated section drawing whose only words are the date, the hour and a short place name, in Hebrew. A red bridge runs like a seam from a river to a train station; one slow day, one field in three states and a fast year pass over it, with rain, flood, trees, animals and people, each heard as it is seen: birds, children laughing, rain, people talking, the stream. The viewer drags the drawing to walk along it and drags the stitched thread below to move in time. Pale line drawing in white, grey, sage and dusty blue with one red line, like a living architectural panorama.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<style>
+@font-face{font-family:Mod;font-weight:300;src:url(fonts/modernist-light.woff)}
+html,body{height:100%;margin:0;overflow:hidden;background:#232a36;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+#stage{position:relative;height:100%;overflow:hidden}canvas{display:block;touch-action:none}
+#c{position:absolute;inset:0;width:100%;height:100%;cursor:grab}#c:active{cursor:grabbing}
+#ui{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:6px;padding:0 clamp(10px,2vw,28px) max(8px,env(safe-area-inset-bottom));transition:opacity .8s;color:#c23649}
+#ui.off{opacity:0}#yr{flex:1;min-width:0;height:48px;cursor:pointer}
+button{width:44px;height:44px;padding:11px;border:0;background:none;color:inherit;cursor:pointer}button svg{width:22px;height:22px;display:block;overflow:visible}
+button:focus-visible,canvas:focus-visible{outline:2px solid #c23649;outline-offset:-3px}
+</style></head><body>
+<div id="stage"><canvas id="c" tabindex="0" role="img" aria-label="חתך לאורך התפר, מהנחל עד הרכבת"></canvas>
+<div id="ui"><button id="play" aria-label="עצירה והמשך"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path id="pi" d="M7 4v14M15 4v14"/></svg></button>
+<canvas id="yr" tabindex="0" role="slider" aria-label="חוט הזמן" aria-valuemin="0" aria-valuemax="100"></canvas>
+<button id="snd" aria-label="צליל" aria-pressed="false"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5v5h3.5L11 17.5v-13L6.5 8.5z" fill="currentColor"/><path id="sw" d="M14.5 8c1.6 1.8 1.6 4.2 0 6M17.5 5.5c3 3.3 3 7.7 0 11"/></svg></button><button id="fs" aria-label="מסך מלא"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 8V3h5M14 3h5v5M19 14v5h-5M8 19H3v-5"/></svg></button></div></div>
+<script src="data.js"></script><script src="world.js"></script><script src="cutouts.js"></script><script src="figures.js"></script><script src="trees.js"></script><script src="scene.js"></script><script src="pergolas.js"></script><script src="life.js"></script><script src="sounds.js"></script><script src="sound.js"></script><script src="app.js"></script>
+</body></html>
